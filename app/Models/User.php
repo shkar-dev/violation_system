@@ -58,4 +58,9 @@ class User extends Authenticatable
     protected $appends = [
         'profile_photo_url',
     ];
+
+    public function meters()
+    {
+        return $this->hasMany(Meter::class);
+    }
 }
